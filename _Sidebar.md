@@ -8,5 +8,5 @@
 
 ***
 
-* [Lista de Atividades de Negócio](https://github.com/RenanPiva/Projeto-Engenharia-de-Software/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)📓            
+* [Lista de Atividades de Negócio](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)📓            
 * [Diagrama de Negócio](https://github.com/RenanPiva/Projeto-Engenharia-de-Software/wiki/Diagrama-de-Ne%C3%B3cios)📈             
