@@ -1,1 +1,1 @@
-![Girl](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Girl.png)
+![Logo](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Girl%20(1).png)
