@@ -13,4 +13,6 @@
 
 ***
 
+[Protótipos](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Prot%C3%B3tipos)
+
             
