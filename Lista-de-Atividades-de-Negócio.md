@@ -1,7 +1,7 @@
 ### Cliente
 
 * Faz o cadastro na plataforma, informando dados pessoais, financeiros e de residência;
-* Busca por Jogadores especializados na área que o cliente desejar serviço;
+* Busca por Jogadores especializados na área que o cliente deseja serviço;
 * Informa os objetos ou o level a ser pego pelo jogador;
 * Combina uma data para a entrega/finalização do serviço;
 * Envia uma proposta para um jogador;
