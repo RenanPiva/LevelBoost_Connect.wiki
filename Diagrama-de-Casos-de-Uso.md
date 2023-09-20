@@ -1,1 +1,1 @@
-![](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Diagrama%20de%20Casos%20de%20Uso.png)
+![](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Diagrama%20de%20Casos%20de%20Usos.png)
