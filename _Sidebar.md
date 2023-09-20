@@ -14,6 +14,6 @@
 ***
 
 * [Protótipo](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Prot%C3%B3tipos)📱
-* ![Diagrama de Casos de Uso](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Diagrama-de-Casos-de-Uso)
+* [Diagrama de Casos de Uso](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Diagrama-de-Casos-de-Uso)
 
             
