@@ -2,4 +2,7 @@
 | ----- | ------- |
 | Atores | placeholder |
 | Sumário | placeholder |
-| Pré-eliminares| placeholder |
+| Preliminares| placeholder |
+| Pós-condição | placeholder |
+| Ponto de Inclusão | placeholder |
+| Ponto de Extensão | placeholder |
