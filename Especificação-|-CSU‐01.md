@@ -1,4 +1,4 @@
-| | CU-01 - Procura um jogador |
+| | CSU-01 - Procura um jogador |
 | ----- | ------- |
 | Atores | placeholder |
 | Sumário | placeholder |
