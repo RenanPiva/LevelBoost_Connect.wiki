@@ -1,8 +1,10 @@
-| | CSU-05 - Aceita uma proposta |
+| | CSU-05 Recusa proposta |
 | ----- | ------- |
-| Atores | placeholder |
-| Sumário | placeholder |
-| Preliminares| placeholder |
-| Pós-condição | placeholder |
-| Ponto de Inclusão | placeholder |
-| Ponto de Extensão | placeholder |
+| Atores | Jogador |
+| Sumário | Área que o jogador pode re.|
+| Pré-Condições| A Levelboost exibe a página de pagamentos disponíveis para o cliente.|
+| Pós-Condições | A Levelboost gera um formulário que será enviado  para o jogador avisando que o pagamento foi realizado.|
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
+| Ponto de Extensão | Não há nenhum Ponto de Extensão |
+
+
