@@ -1,4 +1,4 @@
-| | CU-04 - Avaliar Serviço Realizado |
+| | CSU-04 - Avaliar Serviço Realizado |
 | ----- | ------- |
 | Atores | placeholder |
 | Sumário | placeholder |
