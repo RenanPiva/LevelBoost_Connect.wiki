@@ -1,4 +1,4 @@
-| | CU-03 - Realiza o Pagamento |
+| | CSU-03 - Realiza o Pagamento |
 | ----- | ------- |
 | Atores | placeholder |
 | Sumário | placeholder |
