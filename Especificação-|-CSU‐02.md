@@ -1,4 +1,4 @@
-| | CU-02 - Envia uma proposta |
+| | CSU-02 - Envia uma proposta |
 | ----- | ------- |
 | Atores | Cliente|
 | Sumário | Envia uma proposta para o jogador|
