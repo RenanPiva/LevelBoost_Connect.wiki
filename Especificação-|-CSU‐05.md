@@ -1,4 +1,4 @@
-| | CU-05 - Aceita uma proposta |
+| | CSU-05 - Aceita uma proposta |
 | ----- | ------- |
 | Atores | placeholder |
 | Sumário | placeholder |
