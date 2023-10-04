@@ -1,4 +1,4 @@
-### 🔝LevelBoost Connect🔝
+### 🔝[LevelBoost Connect](https://github.com/RenanPiva/LevelBoost_Connect/wiki)🔝
 
 ***
 
