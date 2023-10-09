@@ -15,9 +15,9 @@
 4. O cliente volta para a pagina para escolher um novo serviço.
 
 ## Fluxo alternativo:
-2.1 O dia desejado não está disponível, retorna ao passo 2 do fluxo principal
+2.1 Cliente não recebe a notificação, retorna ao 1
 
-3.1 Não existe a forma de pagamento desejada, retorna ao passo 3 do fluxo principal
+3.1 o cliente não avaliou o jogador, pula para o passo 4
 
 ## Fluxo de exceção:
 2.1 O jogador não concluiu ainda o serviço, retorna ao passo 1 do fluxo principal.
