@@ -13,9 +13,9 @@
 3. O jogador escolhe se irá aceitar a proposta.
 
 ## Fluxo alternativo:
-3.1 O jogador recusou a proposta, retorna a etapa 2.
+3.1 O jogador recusou a proposta, retorna a etapa 2 fluxo principal.
 
 ## Fluxo de exceção:
-2.1 O jogador não recebeu nenhuma proposta, retorna a etapa 1
+2.1 O jogador não recebeu nenhuma proposta, retorna a etapa 1 do fluxo principal
 
-3.1 O jogador já aceitou uma proposta, retorna a etapa 2
+3.1 O jogador já aceitou uma proposta, retorna a etapa 2 fluxo principal
