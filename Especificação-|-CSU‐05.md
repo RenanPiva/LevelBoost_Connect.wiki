@@ -16,4 +16,4 @@
 2.1 O jogador não possui um serviço ativo mostrando o calendário vazio.
 
 ## Fluxo de exceção:
-2.1 O jogador não concluiu ainda o serviço, retorna ao passo 2 do fluxo principal.
+3.1 O jogador não concluiu ainda o serviço, retorna ao passo 2 do fluxo principal.
