@@ -7,4 +7,15 @@
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
+## Fluxo Principal:
+1. O jogador acessa a pagina de propostas recebidas.
+2. O jogador escolhe a proposta que deseja averiguar.
+3. O jogador escolhe se irá aceitar a proposta.
 
+## Fluxo alternativo:
+3.1 O jogador recusou a proposta, retorna a etapa 2.
+
+## Fluxo de exceção:
+2.1 O jogador não recebeu nenhuma proposta, retorna a etapa 1
+
+3.1 O jogador já aceitou uma proposta, retorna a etapa 2
