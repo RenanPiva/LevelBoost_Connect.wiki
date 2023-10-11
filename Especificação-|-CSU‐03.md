@@ -1,4 +1,4 @@
-| | CSU-02 - Realiza pagamento |
+| | CSU-03 - Realiza pagamento |
 | ----- | ------- |
 | Atores | Cliente|
 | Sumário | Área que o cliente realiza o pagamento para o jogador.|
