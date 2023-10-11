@@ -1,4 +1,4 @@
-| | CSU-05 Verifica a agenda de serviços aceitos |
+| | CSU-06 Verifica a agenda de serviços aceitos |
 | ----- | ------- |
 | Atores | Jogador |
 | Sumário | Área que o jogador pode verificar os seus dias disponíveis e os dias que precisa trabalhar. |
