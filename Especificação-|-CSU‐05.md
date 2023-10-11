@@ -1,4 +1,4 @@
-| | CSU-04 - Propostas |
+| | CSU-05 - Propostas |
 | ----- | ------- |
 | Atores | Jogador |
 | Sumário | Área que o jogador pode aceitar ou recusar uma proposta de um cliente. |
