@@ -1,4 +1,4 @@
-| | CSU-01 - Procura um jogador |
+| | CSU-02 - Procura um jogador |
 | ----- | ------- |
 | Atores | Cliente|
 | Sumário | Pode procura um jogador e enviar uma proposta a ele.|
