@@ -8,12 +8,9 @@
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O jogador abre a pagina do calendário.
+1. O jogador solicita a visualização do calendário
 2. O jogador analisa os dias onde possui um serviço ativo.
-3. Após conclusão do serviço o calendário fica livre
+3. Após conclusão do serviço o calendário mostra os dias livres
 
 ## Fluxo alternativo:
 2.1 O jogador não possui um serviço ativo mostrando o calendário vazio.
-
-## Fluxo de exceção:
-3.1 O jogador não concluiu ainda o serviço, retorna ao passo 2 do fluxo principal.
