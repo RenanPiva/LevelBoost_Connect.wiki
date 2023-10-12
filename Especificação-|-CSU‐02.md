@@ -13,4 +13,4 @@
 3. O cliente solicita a tela de status da proposta.
 
 ## Fluxo alternativo:
-2.1 Se a proposta não atender aos critérios estabelecidos, retorna ao passo 1 do fluxo principal.
+ 2.1 Se a proposta não atender aos critérios estabelecidos, retorna ao passo 1 do fluxo principal.
