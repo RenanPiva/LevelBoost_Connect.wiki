@@ -15,6 +15,6 @@
 3.1 O jogador recusou a proposta, retorna a etapa 1 fluxo principal
 
 ## Fluxo de exceção:
-1.1 O jogador não recebeu nenhuma proposta.
+1.1 O jogador não recebeu nenhuma proposta, fim do fluxo.
 
-3.1 O jogador já aceitou uma proposta, retorna a etapa 2 fluxo principal
+2.1 O jogador já tem um serviço em andamento, retorna a etapa 1 do fluxo principal
