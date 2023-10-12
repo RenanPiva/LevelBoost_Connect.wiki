@@ -16,5 +16,3 @@
 
 ## Fluxo de exceção:
 1.1 O jogador não recebeu nenhuma proposta, fim do fluxo.
-
-2.1 O jogador já tem um serviço em andamento, retorna a etapa 1 do fluxo principal
