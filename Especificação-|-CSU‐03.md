@@ -9,16 +9,16 @@
 
 
 ## Fluxo Principal:
-1. O cliente acessa a pagina em que a proposta foi aceita.
-2. O cliente escolhe o dia que deseja que o serviço seja realizado.
-3. O cliente escolhe a forma de pagamento.
-4. O cliente realiza o pagamento.
-5. O sistema apresenta um chat para conversar com o jogador.
+1. O cliente solicita a pagina em que a proposta foi aceita.
+2. O cliente escolhe a forma de pagamento.
+3. O Cliente fornece os detalhes do método de pagamento (cartão de crédito, PayPal, etc).
+3. O cliente realiza o pagamento.
+4. O Cliente solicita um chat para conversar com o jogador.
 
 ## Fluxo alternativo:
-2.1 O dia desejado não está disponível, retorna ao passo 2 do fluxo principal
-
-3.1 Não existe a forma de pagamento desejada, retorna ao passo 3 do fluxo principal
+3.1 Se os detalhes do método de pagamento fornecidos forem inválidos ou não puderem ser verificados, retorna ao passo 2 do fluxo principal.
 
 ## Fluxo de exceção:
-4.1 O pagamento não é aceito, retorna ao passo 3 do fluxo principal.
+2.1 O cliente não encontra a forma de pagamento desejada, retorna ao passo 1 do fluxo principal.
+
+3.2 Se houver uma falha no processamento do pagamento devido a problemas técnicos, falta de saldo ou outras questões, retorna ao passo 2 do fluxo principal.
