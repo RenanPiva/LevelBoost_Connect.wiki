@@ -7,3 +7,11 @@
 | ----- | ------- |
 | Nome | Nome completo do cliente. |
 | Dados_pagamento | Dados da forma de pagamento do cliente. |
+
+***
+### Classe Jogador
+| Atores | Descrição |
+| ----- | ------- |
+| Nome_Jogador | Nome completo do Jogador. |
+| Data_disponivel | Data em que o jogador se encontra disponível para realizar um serviço. |
+| ID_Jogo | ID dos jogos em que o jogador realiza os serviços. |
