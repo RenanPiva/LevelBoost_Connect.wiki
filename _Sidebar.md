@@ -27,7 +27,7 @@
 
 ***
 
-[Diagrama de Domínio & Dicionário de Dados 💾](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Diagrama-de-Domínio-&-Dicionário-de-Dados)
+* [Diagrama de Domínio & Dicionário de Dados 💾](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Diagrama-de-Domínio-&-Dicionário-de-Dados)
                                            
 
 
