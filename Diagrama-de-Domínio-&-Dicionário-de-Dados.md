@@ -23,3 +23,26 @@
 | Status | Condição em que se encontra a proposta. |
 | ID_proposta | Numero da proposta. |
 | Valor | Valor da proposta. |
+
+***
+### Classe Pagamento
+| Atores | Descrição |
+| ----- | ------- |
+| ID_Pagamento | Numero do pagamento. |
+| Dados_pagamento | Dados da forma de pagamento do cliente. |
+| Valor_serviço | Preço do serviço. |
+
+***
+### Classe Serviço
+| Atores | Descrição |
+| ----- | ------- |
+| ID_serviço | Numero do serviço. |
+| Tipo_serviço | Tipo de serviço escolhido dentro das opções disponíveis. |
+| Status | Condição em que se encontra o serviço. |
+
+***
+### Classe Feedback
+| Atores | Descrição |
+| ----- | ------- |
+| Nota_serviço | Nota atribuída ao serviço. |
+| Nome_Jogador | Nome completo do Jogador. |
