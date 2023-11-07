@@ -1,0 +1,1 @@
+![](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Diagrama%20de%20Dom%C3%ADnio%20%26%20Dicion%C3%A1rio%20de%20Dadoss.png)
