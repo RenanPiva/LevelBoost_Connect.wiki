@@ -9,7 +9,7 @@
 
 ## Fluxo Principal:
 1. O jogador solicita a visualização do calendário
-2. O jogador analisa os dias onde possui um serviço ativo.
+2. O jogador observa os dias que o cliente escolheu para realizar o serviço.
 3. Após conclusão do serviço o calendário mostra os dias livres
 
 ## Fluxo alternativo:
