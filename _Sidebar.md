@@ -32,7 +32,7 @@
 
 ***
 
-* [Modelo de Projeto com a sequência dos Casos de Uso ](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Modelo-de-Projeto-com-a-sequência-dos-Casos-de-Uso)🏗️
+* [Sequência dos casos de uso ](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Sequência-dos-casos-de-uso)🏗️
                                            
 
 
