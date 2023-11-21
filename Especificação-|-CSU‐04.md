@@ -8,8 +8,9 @@
 | Ponto de Extensão | Não há nenhum Ponto de Extensão |
 
 ## Fluxo Principal:
-1. O jogador analisa as propostas recebidas.
-2. O jogador aceitou a proposta.
+1. O jogador solicita a lista de propostas recebidas para analisa-las.  
+2. O jogador solicita a pagina de uma proposta.
+3. O jogador aceita uma proposta. 
 
 ## Fluxo alternativo:
 3.1 O jogador recusou a proposta, retorna a etapa 1 fluxo principal
