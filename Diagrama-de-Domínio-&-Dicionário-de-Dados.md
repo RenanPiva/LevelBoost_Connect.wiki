@@ -1,4 +1,4 @@
-![](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/CSU.png)
+![](https://github.com/RenanPiva/LevelBoost_Connect/blob/main/Imagens/Diagrama%20de%20Dom%C3%ADnio.png)
 
 ***
 ## Dicionário 
