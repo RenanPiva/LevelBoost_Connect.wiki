@@ -1,4 +1,4 @@
-| | CSU-06 - Status do serviço |
+| | CSU-06 - Satus do serviço & chat |
 | ----- | ------- |
 | Atores | Cliente, Jogador|
 | Sumário | Área onde o cliente e jogador podem interagir.|
