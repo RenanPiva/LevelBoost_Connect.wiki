@@ -29,6 +29,10 @@
 ***
 
 * [Diagrama de Domínio & Dicionário de Dados 💾](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Diagrama-de-Domínio-&-Dicionário-de-Dados)
+
+***
+
+* [Modelo de Projeto com a sequência dos Casos de Uso](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Modelo-de-Projeto-com-a-sequência-dos-Casos-de-Uso)
                                            
 
 
