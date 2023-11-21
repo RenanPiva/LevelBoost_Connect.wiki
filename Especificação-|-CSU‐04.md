@@ -1,4 +1,4 @@
-| | CSU-05 - Propostas |
+| | CSU-04 - Propostas |
 | ----- | ------- |
 | Atores | Jogador |
 | Sumário | Jogador aceita uma proposta. |
