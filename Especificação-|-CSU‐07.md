@@ -1,4 +1,4 @@
-| | CSU-04 - Avaliação do serviço realizado |
+| | CSU-07 - Avaliação do serviço realizado |
 | ----- | ------- |
 | Atores | Cliente |
 | Sumário | Área que o cliente realiza a avaliação do serviço realizado pelo jogador. |
