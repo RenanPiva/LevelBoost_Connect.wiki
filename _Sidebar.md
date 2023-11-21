@@ -20,10 +20,11 @@
 
 * [Especificação | CSU‐01 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9001)                 
 * [Especificação | CSU‐02 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9002)                          
-* [Especificação | CSU‐0a 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9003)                   
-* [Especificação | CSU‐0b 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9004)                             
-* [Especificação | CSU‐0c 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9005)   
-* [Especificação | CSU‐0d 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU%E2%80%9006)   
+* [Especificação | CSU‐03 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especificação-%7C-CSU‐03)                   
+* [Especificação | CSU‐04 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especificação-%7C-CSU‐04)                             
+* [Especificação | CSU‐05 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especificação-%7C-CSU‐05)   
+* [Especificação | CSU‐06 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especificação-%7C-CSU‐06) 
+* [Especificação | CSU‐07 📁](https://github.com/RenanPiva/LevelBoost_Connect/wiki/Especificação-%7C-CSU‐07) 
 
 ***
 
