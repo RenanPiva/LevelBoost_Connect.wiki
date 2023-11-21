@@ -14,3 +14,4 @@
 
 ## Fluxo alternativo:
 2.1 O jogador não possui um serviço ativo mostrando o calendário vazio.
+
